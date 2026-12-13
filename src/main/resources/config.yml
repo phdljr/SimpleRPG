@@ -1,0 +1,26 @@
+# SimpleRPG 설정
+
+# RPG 월드 이름. 비워 두면 서버 기본 월드(server.properties 의 level-name)
+world: ""
+
+# 자연 스폰되는 적대 몹이 RPG 몬스터로 바뀔 확률 (0.0 ~ 1.0)
+# 어떤 몬스터가 나올지는 마을에서의 거리(지역)에 따라 정해짐
+natural-replace-chance: 0.35
+
+# 크리퍼 폭발 등 몹이 지형을 부수는지 (false 권장: 마을·투기장 보존)
+mob-griefing: false
+
+# 최대 레벨
+max-level: 30
+
+# 마나
+mana:
+  max: 100
+  # 초당 회복량 (직업별 보정은 코드에서 적용: 마법사 x1.6)
+  regen-per-second: 5
+
+# 보스 체력바가 보이는 거리 (블록)
+boss-bar-range: 48
+
+# 투기장 보스를 쓰러뜨린 뒤 다시 소환할 수 있을 때까지 (초)
+boss-cooldown-seconds: 180

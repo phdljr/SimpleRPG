@@ -1,0 +1,10 @@
+name: SimpleRPG
+version: '${version}'
+main: com.example.simplerpg.SimpleRpgPlugin
+api-version: '26.3'
+description: 전사·마법사·궁수 3직업, 직업별 스킬 4개, 몬스터 5종, 보스 3종의 간단한 RPG
+author: example
+permissions:
+  simplerpg.admin:
+    description: 몬스터·보스 소환, 레벨 설정 등 관리 명령
+    default: op
